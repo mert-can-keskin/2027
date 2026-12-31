@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#16090e">
+    <meta name="description" content="Sevgilime özel, 2027 ve sonsuzluk dolu küçük dünyamız.">
+
+    <title>2027 & Sonsuz | Sevgilim ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SİNEMATİK AÇILIŞ PERDESİ -->
+    <div class="intro-curtain" id="introCurtain" aria-hidden="true">
+        <div class="curtain-inner">
+            <span class="curtain-eyebrow">PRIVATE EDITION • 2027</span>
+            <div class="curtain-title">Sonsuz</div>
+            <div class="curtain-bar"><span></span></div>
+            <p class="curtain-sub">Sadece senin için hazırlanıyor...</p>
+        </div>
+    </div>
+
+    <!-- OKUMA İLERLEME ÇUBUĞU -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ATMOSFER & IŞIK -->
+    <div class="ambient-glow"></div>
+    <div class="cursor-spotlight" id="cursorSpotlight"></div>
+    <div class="stars" id="stars"></div>
+    <div class="confetti-layer" id="confettiLayer"></div>
+
+    <!-- ARKA PLAN MÜZİĞİ -->
+    <audio id="bgMusic" src="./music/music.mp3" loop preload="auto"></audio>
+    <button class="music-button" id="musicButton" type="button" aria-label="Müziği aç veya kapat">
+        <span class="music-bars" aria-hidden="true">
+            <i></i><i></i><i></i>
+        </span>
+        <span id="musicLabel">Müziği Aç</span>
+    </button>
+
+    <!-- NAVİGASYON -->
+    <nav class="navbar">
+        <a href="#home" class="logo">2027 <span>∞</span></a>
+
+        <div class="nav-links">
+            <a href="#story">Hikâyemiz</a>
+            <a href="#memories">Anılarımız</a>
+            <a href="#letter">Mektubum</a>
+        </div>
+
+        <span class="nav-heart">♥</span>
+    </nav>
+
+    <main>
+
+        <!-- AÇILIŞ -->
+        <section class="hero" id="home">
+            <div class="hero-decoration">✦</div>
+
+            <div class="hero-content">
+                <p class="eyebrow">SANA ÖZEL BİR DÜNYA</p>
+                <p class="hero-subtitle">Bir hikâye, iki kalp...</p>
+
+                <h1>
+                    2027 <span>&</span><br>
+                    <em>Sonsuz</em>
+                </h1>
+
+                <div class="hero-line"></div>
+
+                <p class="hero-description">
+                    Sevgilim, bu küçük dünya senin için.
+                    Çünkü benim en güzel hikâyem sensin.
+                </p>
+
+                <button class="primary-button" id="startButton">
+                    <span>Hikâyemizi Keşfet</span>
+                    <span>↗</span>
+                </button>
+
+                <p class="hero-bottom">Müziği açmak için dokun • Sonsuzluğa açılan kapı ♡</p>
+            </div>
+
+            <div class="hero-bottom-label"> FOREVER</div>
+        </section>
+
+        <!-- HİKÂYEMİZ -->
+        <section class="story section" id="story">
+            <div class="section-heading">
+                <p class="eyebrow">FOREVER UFAKLIK </p>
+                <h2>Bizim <em>Hikâyemiz</em></h2>
+                <p>Her güzel hikâyenin en güzel tarafı, birlikte yazılmasıdır.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-number">01</span>
+                    <div>
+                        <h3>Bir Tesadüften Fazlası</h3>
+                        <p>Hayatıma girdiğin ve her şeyi güzelleştirdiğin o güzel hikâye...</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-number">02</span>
+                    <div>
+                        <h3>Biriktirdiğimiz Anılar</h3>
+                        <p>Kahkahalarımız, bakışlarımız ve sadece bize ait küçük mutluluklar.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-number">03</span>
+                    <div>
+                        <h3>Bugün ve Her Gün</h3>
+                        <p>Seninle geçen her gün, yeniden sevmek için başka bir sebep.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-number">∞</span>
+                    <div>
+                        <h3>Henüz Yaşamadığımız Yarınlar</h3>
+                        <p>En güzel anılarımızın henüz yaşanmamış olması dileğiyle...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOTOĞRAF GALERİSİ -->
+        <section class="memories section" id="memories">
+            <div class="section-heading">
+                <p class="eyebrow">AŞKIMMMMM</p>
+                <h2>Birlikte <em>Güzelleşen Zaman</em></h2>
+                <p>Her fotoğraf, kalbimde sakladığım başka bir hikâye.</p>
+            </div>
+
+            <div class="gallery" id="gallery"></div>
+
+            <p class="gallery-note">Her karede biraz sen, biraz biz... ♡</p>
+        </section>
+
+        <!-- GERİ SAYIM -->
+        <section class="countdown-section section">
+            <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+            <h2>2027'ye <em>Birlikte...</em></h2>
+            <p class="countdown-description">Yeni bir yıl, yeni hayaller ve yine sen.</p>
+
+            <div class="countdown" id="countdown">
+                <div class="time-box">
+                    <strong id="days">00</strong>
+                    <span>GÜN</span>
+                </div>
+                <div class="time-box">
+                    <strong id="hours">00</strong>
+                    <span>SAAT</span>
+                </div>
+                <div class="time-box">
+                    <strong id="minutes">00</strong>
+                    <span>DAKİKA</span>
+                </div>
+                <div class="time-box">
+                    <strong id="seconds">00</strong>
+                    <span>SANİYE</span>
+                </div>
+            </div>
+
+            <p class="countdown-footer">2027 & Sonsuzluk ♾</p>
+        </section>
+
+        <!-- AŞK MEKTUBU -->
+        <section class="letter-section section" id="letter">
+            <div class="section-heading">
+                <p class="eyebrow">CHAPTER 03 — FROM MY HEART</p>
+                <h2>Sana Bir <em>Mektubum Var</em></h2>
+                <p>Bazen kalbin söylediklerini kelimelere dökmek gerekir.</p>
+            </div>
+
+            <div class="envelope" id="envelope">
+                <div class="envelope-top"></div>
+                <div class="envelope-content">
+                    <span class="wax-seal">♥</span>
+                    <p>TO MY LOVE</p>
+                    <h3>Sevgilim</h3>
+                    <span class="envelope-hint">Mektubunu açmak için dokun</span>
+                </div>
+            </div>
+
+            <div class="letter-paper" id="letterPaper">
+                <p class="letter-date">1 OCAK 2027</p>
+                <h3>Canım Sevgilim,</h3>
+                <p>Yeni bir yıla girerken sana söylemek istediğim o kadar çok şey var ki...</p>
+                <p>Bazen ne kadar sevdiğimi anlatacak kelimeleri bulamıyorum. Ama şunu biliyorum: Seninle geçirdiğim her an benim için çok kıymetli.</p>
+                <p>Birlikte güldüğümüz anlar, küçücük mutluluklarımız, birbirimize baktığımız o güzel anlar... Hepsi kalbimde ayrı bir yerde.</p>
+                <p>2027'de de seninle daha çok gülmek, daha çok anı biriktirmek ve hayatın bütün güzelliklerini birlikte karşılamak istiyorum.</p>
+                <p>İyi ki hayatımdasın. İyi ki yollarımız kesişmiş. Seni bugün de, yarın da, bütün yarınlarda da çok seviyorum.</p>
+                <p class="letter-signature">Sonsuz sevgimle... ♥</p>
+                <p class="letter-from">2027 & Sonsuz</p>
+            </div>
+        </section>
+
+        <!-- 100 SEVME SEBEBİ -->
+        <section class="reasons-section section">
+            <div class="section-heading">
+                <p class="eyebrow">CHAPTER 04 — 100 REASONS</p>
+                <h2>Seni Sevmemin <em>Sebebi</em></h2>
+                <p>Aslında 100 sebep bile seni anlatmaya yetmez.</p>
+            </div>
+
+            <div class="reason-card">
+                <span class="reason-number" id="reasonNumber">01 / 100</span>
+                <div class="reason-heart">♡</div>
+                <h3 id="reasonText">Gülüşün, en kötü günümü bile güzelleştirebildiği için.</h3>
+
+                <div class="reason-actions">
+                    <button class="secondary-button" id="reasonButton">
+                        Bir Sebep Daha <span>→</span>
+                    </button>
+                    <button class="ghost-button" id="randomReasonButton" type="button">
+                        ✦ Rastgele Çek
+                    </button>
+                </div>
+                <p class="reason-progress" id="reasonProgress">Keşfedilen: 1 / 100</p>
+            </div>
+        </section>
+
+        <!-- SÜRPRİZ KUTUSU -->
+        <section class="gift-section section">
+            <div class="section-heading">
+                <p class="eyebrow">CHAPTER 05 — A LITTLE SURPRISE</p>
+                <h2>Senin İçin <em>Bir Sürprizim Var</em></h2>
+                <p>Her güzel şeyin içinde küçük bir sürpriz saklıdır.</p>
+            </div>
+
+            <button class="gift-box" id="giftButton" aria-label="Hediyeyi aç">
+                <span class="gift-bow">✦</span>
+                <span class="gift-lid"></span>
+                <span class="gift-body"></span>
+                <span class="gift-ribbon"></span>
+            </button>
+
+            <p class="gift-hint">Kutuyu açmak için dokun ♡</p>
+
+            <div class="gift-message" id="giftMessage">
+                <span>♡</span>
+                <h3>En Güzel Hediyem Sensin.</h3>
+                <p>Sana verebileceğim en güzel şey, her yeni günde seni yeniden sevmek.</p>
+                <div class="wish-ticket">
+    <small>2027 DİLEK KARTI</small>
+    <strong>SENİNLE SONSUZA KADAR GİTMEK İSTİYORUM, UFAKLIK. :)</strong>
+</div>
+        </section>
+
+        <!-- SONSUZLUK -->
+        <section class="final-section section">
+            <div class="final-stars">✦ &nbsp; ✧ &nbsp; ✦</div>
+            <p class="eyebrow">OUR STORY NEVER ENDS</p>
+            <h2>Bazı hikâyeler<br><em>hiç bitmez.</em></h2>
+            <p class="final-text">
+                Yıllar geçer, takvimler değişir, dünya dönmeye devam eder.
+                Ama kalbimdeki yerin hep aynı kalır.
+            </p>
+            <div class="final-heart">♥</div>
+            <h3>Sevgilim</h3>
+            <div class="final-year">2027 <span>&</span> ∞</div>
+            <p class="final-signature">Sonsuzluğa...</p>
+        </section>
+
+    </main>
+
+    <!-- FOTOĞRAF MODALI -->
+    <div class="photo-modal" id="photoModal">
+        <button class="close-modal" id="closeModal" aria-label="Kapat">×</button>
+        <img id="modalImage" src="" alt="Birlikte güzel bir anımız">
+        <p id="modalCaption"></p>
+    </div>
+
+    <footer>
+        <p>Bu küçük dünya, kalbimin en güzel yerine ait.</p>
+        <span>2027 & SONSUZ ♡</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
